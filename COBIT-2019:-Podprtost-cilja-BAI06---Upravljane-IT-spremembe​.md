@@ -28,5 +28,20 @@
 
 ## Katere metrike cilja BAI06 so na storitvi GitHub podprte samodejno?
 
-###
+### Evaluate, prioritize and authorize change requests
+1. Je podprto pri mergu konfliktu nam napiše koliko sprememb je potrebnih
+2. Ni podprto
+
+### Manage emergency changes
+1. Ni podprto
+2. Ni podprto
+
+### Track and report change status
+1. Je podprto preko issues in pull zahtev
+2. Ni podprto
+
+### Close and document the changes
+1. Ni podprto
+2. Ni podprto
+
 
