@@ -21,7 +21,12 @@
 3. Je podprto preko tabele kanban
 4. Je podprto preko issues
 
+### Close and document the changes
+1. Ni podprto
+2. Je podprto preko commit opisa
+3. Ni podprto
 
 ## Katere metrike cilja BAI06 so na storitvi GitHub podprte samodejno?
 
+###
 
